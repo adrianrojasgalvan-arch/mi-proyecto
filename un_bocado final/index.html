@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Un Bocado - Brownies y Tortas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fffaf7;
+      color: #4e2c18;
+    }
+
+    header {
+      background: linear-gradient(to right, #f78ca0, #fbc8d4);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      position: relative;
+    }
+
+    header img {
+      width: 120px;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      border-radius: 50%;
+      background: white;
+      padding: 10px;
+    }
+
+    header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background-color: #ffe4ec;
+      padding: 1rem 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4e2c18;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .products, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      max-height: 220px;
+      object-fit: cover;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .whatsapp-button {
+      display: inline-block;
+      margin-top: 1rem;
+      background-color: #25D366;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .whatsapp-button:hover {
+      background-color: #1ebe5d;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #ffe4ec;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.jpg" alt="Logo Un Bocado">
+    <h1>Un Bocado</h1>
+    <p>Brownies y tortas que enamoran</p>
+  </header>
+
+  <nav>
+    <a href="#quienes-somos">Quiénes somos</a>
+    <a href="#productos">Productos</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="quienes-somos">
+    <h2>Quiénes somos</h2>
+    <p>Bienvenidos a <strong>Un Bocado</strong>, donde cada pastel y brownie está hecho con amor, sabor y calidad. Nuestro compromiso es endulzar tus momentos especiales con productos caseros, frescos y 100% deliciosos.</p>
+  </section>
+
+  <section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="products">
+      <div class="card">
+        <img src="brownie.jpg" alt="Brownie con coco rallado">
+        <h3>Brownie Clásico</h3>
+        <p>Suave, húmedo y cubierto con coco rallado. Perfecto para acompañar tu café.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Un Bocado. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
